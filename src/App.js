@@ -1,23 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import ProfileCard from "./ProfileCard";
+import "./ProfileCard.css";
+// import codeIcon from "./code-icon.png";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div
+      className="App"
+      style={{ display: "flex", justifyContent: "center", marginTop: "50px" }}
+    >
+      <ProfileCard
+        name="Mubarik Akbar"
+        title="Frontend Developer"
+        handle="mubarik-akbar"
+        status="Online"
+        contactText="Contact Me"
+        avatarUrl="/mubarik.png"
+        showUserInfo={true}
+        enableTilt={true}
+        enableMobileTilt={false}
+        onContactClick={() =>
+          window.open(
+            "https://www.linkedin.com/in/mubarik-akbar/",
+            "_blank",
+            "noopener,noreferrer"
+          )
+        }
+      />
     </div>
   );
 }
